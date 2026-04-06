@@ -1,0 +1,125 @@
+@import "tailwindcss";
+
+:root {
+  --background: #07121e;
+  --background-muted: #0d2031;
+  --foreground: #ecf3ea;
+  --foreground-muted: #90a8b1;
+  --line: rgba(228, 241, 231, 0.1);
+  --forest: #2e7d52;
+  --forest-bright: #7ed38f;
+  --amber: #e1b96f;
+  --grave: #7d8994;
+  --danger: #be7d67;
+  --panel: rgba(7, 18, 30, 0.74);
+  --panel-strong: rgba(10, 25, 40, 0.9);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-night: var(--background);
+  --color-night-muted: var(--background-muted);
+  --color-line: var(--line);
+  --color-forest: var(--forest);
+  --color-forest-bright: var(--forest-bright);
+  --color-amber: var(--amber);
+  --color-grave: var(--grave);
+  --color-danger: var(--danger);
+  --color-panel: var(--panel);
+  --color-panel-strong: var(--panel-strong);
+  --font-sans: var(--font-geist);
+  --font-mono: var(--font-jetbrains-mono);
+  --font-display: var(--font-instrument-serif);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist), sans-serif;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 20% 18%, rgba(126, 211, 143, 0.17), transparent 28%),
+    radial-gradient(circle at 84% 12%, rgba(225, 185, 111, 0.12), transparent 30%),
+    radial-gradient(circle at 50% 100%, rgba(8, 37, 57, 0.9), transparent 48%);
+  z-index: -2;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(126, 211, 143, 0.3);
+}
+
+.glass-panel {
+  background: var(--panel);
+  backdrop-filter: blur(18px);
+  border: 1px solid var(--line);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+}
+
+.forest-grid {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 60px 60px;
+  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.8), transparent);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.scrollbar-none {
+  scrollbar-width: none;
+}
+
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+
+.canopy-glow {
+  box-shadow:
+    0 0 0 1px rgba(126, 211, 143, 0.15),
+    0 0 40px rgba(126, 211, 143, 0.16);
+}
+
+.grain-overlay::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.12;
+  background-image:
+    linear-gradient(120deg, rgba(255, 255, 255, 0.08), transparent 22%),
+    linear-gradient(0deg, rgba(255, 255, 255, 0.02) 50%, transparent 50%);
+  background-size: 100% 100%, 3px 3px;
+}

@@ -1,0 +1,59 @@
+{
+  "name": "gitgrove",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A cinematic Next.js experience that renders GitHub profiles as a living forest and graveyard.",
+  "keywords": [
+    "nextjs",
+    "react-three-fiber",
+    "github",
+    "data-visualization",
+    "3d",
+    "portfolio"
+  ],
+  "author": "Pathik Singh",
+  "homepage": "https://github.com/PathikSingh/gitgrove",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PathikSingh/gitgrove.git"
+  },
+  "bugs": {
+    "url": "https://github.com/PathikSingh/gitgrove/issues"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@auth/core": "^0.34.3",
+    "@react-three/drei": "^10.7.7",
+    "@react-three/fiber": "^9.5.0",
+    "@react-three/postprocessing": "^3.0.4",
+    "@tanstack/react-query": "^5.95.2",
+    "clsx": "^2.1.1",
+    "framer-motion": "^12.38.0",
+    "html-to-image": "^1.11.13",
+    "next": "15.5.14",
+    "next-auth": "^5.0.0-beta.30",
+    "postprocessing": "^6.39.0",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "tailwind-merge": "^3.3.1",
+    "three": "^0.180.0",
+    "zustand": "^5.0.12"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "15.5.14",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
